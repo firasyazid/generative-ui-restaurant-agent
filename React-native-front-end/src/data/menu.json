@@ -1,0 +1,612 @@
+{
+  "restaurant": "Palate",
+  "currency": "USD",
+  "dishes": [
+    {
+      "id": "d01",
+      "name": "Burrata & Heirloom Tomato",
+      "category": "starter",
+      "price": 16,
+      "calories": 320,
+      "protein": 14,
+      "allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "vegetarian",
+        "fresh",
+        "light"
+      ],
+      "description": "Whole burrata torn over heirloom tomatoes, basil, aged balsamic and a heavy pour of olive oil.",
+      "image": "https://images.unsplash.com/photo-1629145400374-e99188d4443b?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8YnVycmF0YSUyMGhlaXJsb29tJTIwdG9tYXRvJTIwYmFzaWwlMjBwbGF0ZXxlbnwwfDB8fHwxNzg3NDMzMjQxfDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "burrata heirloom tomato basil plate"
+    },
+    {
+      "id": "d02",
+      "name": "Edamame with Chili Salt",
+      "category": "starter",
+      "price": 8,
+      "calories": 190,
+      "protein": 17,
+      "allergens": [
+        "soy"
+      ],
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "light",
+        "high-protein",
+        "fast"
+      ],
+      "description": "Steamed soybean pods tossed hot with flaked chili and sea salt.",
+      "image": "https://images.unsplash.com/photo-1768326119231-bf064c1b8fdf?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8M3x8ZWRhbWFtZSUyMGJvd2wlMjBjaGlsaSUyMHNhbHR8ZW58MHwwfHx8MTc4NzQzMzI0MXww&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "edamame bowl chili salt"
+    },
+    {
+      "id": "d03",
+      "name": "Chicken Gyoza",
+      "category": "starter",
+      "price": 12,
+      "calories": 340,
+      "protein": 19,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "tags": [
+        "fried",
+        "fast"
+      ],
+      "description": "Six pan-seared dumplings, crisp on one side, with a black vinegar and sesame dip.",
+      "image": "https://images.unsplash.com/photo-1638502338747-f7f368214cce?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8cGFuJTIwZnJpZWQlMjBneW96YSUyMGR1bXBsaW5ncyUyMHBsYXRlfGVufDB8MHx8fDE3ODc0MzMyNDJ8MA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "pan fried gyoza dumplings plate"
+    },
+    {
+      "id": "d04",
+      "name": "Miso Soup",
+      "category": "soup",
+      "price": 6,
+      "calories": 90,
+      "protein": 6,
+      "allergens": [
+        "soy"
+      ],
+      "tags": [
+        "vegetarian",
+        "warm",
+        "light",
+        "fast"
+      ],
+      "description": "White miso broth with silken tofu, wakame and spring onion.",
+      "image": "https://images.unsplash.com/photo-1763470260582-894ae15f43bb?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8M3x8bWlzbyUyMHNvdXAlMjBib3dsJTIwdG9mdXxlbnwwfDB8fHwxNzg3NDMzMjQzfDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "miso soup bowl tofu"
+    },
+    {
+      "id": "d05",
+      "name": "Roasted Pumpkin Soup",
+      "category": "soup",
+      "price": 9,
+      "calories": 240,
+      "protein": 5,
+      "allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "vegetarian",
+        "warm",
+        "comfort"
+      ],
+      "description": "Pumpkin roasted until caramelised, blended with ginger and cream, finished with toasted seeds.",
+      "image": "https://images.unsplash.com/photo-1605034997223-1a4819bb58cf?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8cHVtcGtpbiUyMHNvdXAlMjBib3dsJTIwY3JlYW0lMjBzZWVkc3xlbnwwfDB8fHwxNzg3NDMzMjQ0fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "pumpkin soup bowl cream seeds"
+    },
+    {
+      "id": "d06",
+      "name": "Caesar Salad",
+      "category": "salad",
+      "price": 14,
+      "calories": 420,
+      "protein": 12,
+      "allergens": [
+        "dairy",
+        "egg",
+        "gluten",
+        "fish"
+      ],
+      "tags": [
+        "classic"
+      ],
+      "description": "Romaine in an anchovy and parmesan dressing, sourdough croutons, shaved parmesan.",
+      "image": "https://images.unsplash.com/photo-1782839577893-da9383e55c96?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8M3x8Y2Flc2FyJTIwc2FsYWQlMjBwYXJtZXNhbiUyMGNyb3V0b25zfGVufDB8MHx8fDE3ODc0MzMyNDV8MA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "caesar salad parmesan croutons"
+    },
+    {
+      "id": "d07",
+      "name": "Grilled Chicken Quinoa Bowl",
+      "category": "salad",
+      "price": 18,
+      "calories": 480,
+      "protein": 41,
+      "allergens": [],
+      "tags": [
+        "light",
+        "high-protein",
+        "grilled",
+        "fresh"
+      ],
+      "description": "Grilled chicken over quinoa with avocado, chickpeas, cucumber and a lemon-tahini dressing.",
+      "image": "https://images.unsplash.com/photo-1522080213597-473dfd70215c?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8cXVpbm9hJTIwYm93bCUyMGdyaWxsZWQlMjBjaGlja2VuJTIwYXZvY2Fkb3xlbnwwfDB8fHwxNzg3NDMzMjQ2fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "quinoa bowl grilled chicken avocado"
+    },
+    {
+      "id": "d08",
+      "name": "Poke Bowl Salmon",
+      "category": "salad",
+      "price": 22,
+      "calories": 520,
+      "protein": 36,
+      "allergens": [
+        "fish",
+        "soy",
+        "sesame"
+      ],
+      "tags": [
+        "fresh",
+        "high-protein",
+        "light"
+      ],
+      "description": "Raw salmon marinated in soy and sesame over sushi rice with edamame, mango and pickled ginger.",
+      "image": "https://images.unsplash.com/photo-1604259597308-5321e8e4789c?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8c2FsbW9uJTIwcG9rZSUyMGJvd2wlMjByaWNlJTIwYXZvY2Fkb3xlbnwwfDB8fHwxNzg3NDMzMjQ3fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "salmon poke bowl rice avocado"
+    },
+    {
+      "id": "d09",
+      "name": "Margherita Pizza",
+      "category": "main",
+      "price": 17,
+      "calories": 780,
+      "protein": 28,
+      "allergens": [
+        "gluten",
+        "dairy"
+      ],
+      "tags": [
+        "vegetarian",
+        "classic",
+        "filling"
+      ],
+      "description": "Slow-fermented dough, San Marzano tomato, fior di latte and basil, ninety seconds in the wood oven.",
+      "image": "https://images.unsplash.com/photo-1784802841639-a773d10a6a14?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8Mnx8bWFyZ2hlcml0YSUyMHBpenphJTIwd29vZCUyMG92ZW4lMjBiYXNpbHxlbnwwfDB8fHwxNzg3NDMzMjQ4fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "margherita pizza wood oven basil"
+    },
+    {
+      "id": "d10",
+      "name": "Spaghetti Carbonara",
+      "category": "main",
+      "price": 19,
+      "calories": 860,
+      "protein": 32,
+      "allergens": [
+        "gluten",
+        "egg",
+        "dairy"
+      ],
+      "tags": [
+        "classic",
+        "filling",
+        "comfort"
+      ],
+      "description": "Guanciale rendered slowly, tossed off the heat with egg yolk, pecorino and black pepper.",
+      "image": "https://images.unsplash.com/photo-1588013273468-315fd88ea34c?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8Mnx8c3BhZ2hldHRpJTIwY2FyYm9uYXJhJTIwcGFzdGElMjBwZWNvcmlub3xlbnwwfDB8fHwxNzg3NDMzMjQ5fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "spaghetti carbonara pasta pecorino"
+    },
+    {
+      "id": "d11",
+      "name": "Grilled Sea Bass",
+      "category": "main",
+      "price": 34,
+      "calories": 340,
+      "protein": 42,
+      "allergens": [
+        "fish"
+      ],
+      "tags": [
+        "grilled",
+        "light",
+        "high-protein",
+        "seafood"
+      ],
+      "description": "Whole sea bass grilled over charcoal, served with salsa verde and grilled lemon.",
+      "image": "https://images.unsplash.com/photo-1773417461034-75e751de40ba?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8M3x8d2hvbGUlMjBncmlsbGVkJTIwc2VhJTIwYmFzcyUyMGxlbW9uJTIwaGVyYnN8ZW58MHwwfHx8MTc4NzQzMzI1MHww&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "whole grilled sea bass lemon herbs"
+    },
+    {
+      "id": "d12",
+      "name": "Ribeye Steak 300g",
+      "category": "main",
+      "price": 46,
+      "calories": 720,
+      "protein": 58,
+      "allergens": [],
+      "tags": [
+        "grilled",
+        "high-protein",
+        "filling"
+      ],
+      "description": "Dry-aged ribeye grilled over coals, rested, sliced, finished with flaked salt and a peppercorn sauce.",
+      "image": "https://images.unsplash.com/photo-1542365887-1149961dccc7?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8M3x8Z3JpbGxlZCUyMHJpYmV5ZSUyMHN0ZWFrJTIwc2xpY2VkJTIwYm9hcmR8ZW58MHwwfHx8MTc4NzQzMzI1MXww&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "grilled ribeye steak sliced board"
+    },
+    {
+      "id": "d13",
+      "name": "Chicken Tikka Masala",
+      "category": "main",
+      "price": 22,
+      "calories": 690,
+      "protein": 44,
+      "allergens": [
+        "dairy",
+        "nuts"
+      ],
+      "tags": [
+        "spicy",
+        "warm",
+        "comfort",
+        "high-protein"
+      ],
+      "description": "Yoghurt-marinated chicken from the tandoor in a tomato, cream and cashew sauce, with basmati.",
+      "image": "https://images.unsplash.com/photo-1633457027853-106d9bed16ce?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8M3x8Y2hpY2tlbiUyMHRpa2thJTIwbWFzYWxhJTIwY3VycnklMjByaWNlfGVufDB8MHx8fDE3ODc0MzMyNTJ8MA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "chicken tikka masala curry rice"
+    },
+    {
+      "id": "d14",
+      "name": "Pad Thai Prawns",
+      "category": "main",
+      "price": 21,
+      "calories": 640,
+      "protein": 30,
+      "allergens": [
+        "shellfish",
+        "egg",
+        "nuts",
+        "soy",
+        "fish"
+      ],
+      "tags": [
+        "spicy",
+        "fast"
+      ],
+      "description": "Rice noodles wok-tossed with prawns, tamarind, egg and bean sprouts, crushed peanuts on top.",
+      "image": "https://images.unsplash.com/photo-1676300185004-c31cf62d3bc8?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8M3x8cGFkJTIwdGhhaSUyMG5vb2RsZXMlMjBwcmF3bnMlMjBsaW1lfGVufDB8MHx8fDE3ODc0MzMyNTN8MA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "pad thai noodles prawns lime"
+    },
+    {
+      "id": "d15",
+      "name": "Falafel Mezze Plate",
+      "category": "main",
+      "price": 17,
+      "calories": 590,
+      "protein": 21,
+      "allergens": [
+        "gluten",
+        "sesame"
+      ],
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "filling",
+        "fast"
+      ],
+      "description": "Herb-green falafel with hummus, tabbouleh, pickles and warm flatbread.",
+      "image": "https://images.unsplash.com/photo-1768812910769-d037b90aee77?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8ZmFsYWZlbCUyMGh1bW11cyUyMG1lenplJTIwcGxhdHRlcnxlbnwwfDB8fHwxNzg3NDMzMjU0fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "falafel hummus mezze platter"
+    },
+    {
+      "id": "d16",
+      "name": "Beef Smash Burger",
+      "category": "main",
+      "price": 18,
+      "calories": 890,
+      "protein": 46,
+      "allergens": [
+        "gluten",
+        "dairy",
+        "egg",
+        "sesame"
+      ],
+      "tags": [
+        "comfort",
+        "filling",
+        "fast"
+      ],
+      "description": "Two smashed patties with aged cheddar, pickles and burger sauce on a toasted brioche bun.",
+      "image": "https://images.unsplash.com/photo-1567446991062-e8a1209f70b4?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8c21hc2glMjBidXJnZXIlMjBjaGVkZGFyJTIwYnJpb2NoZSUyMGJ1bnxlbnwwfDB8fHwxNzg3NDMzMjU1fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "smash burger cheddar brioche bun"
+    },
+    {
+      "id": "d17",
+      "name": "Mushroom Risotto",
+      "category": "main",
+      "price": 21,
+      "calories": 620,
+      "protein": 16,
+      "allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "vegetarian",
+        "warm",
+        "comfort",
+        "filling"
+      ],
+      "description": "Carnaroli rice cooked with porcini stock, wild mushrooms, butter and parmesan.",
+      "image": "https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8bXVzaHJvb20lMjByaXNvdHRvJTIwcGFybWVzYW4lMjBib3dsfGVufDB8MHx8fDE3ODc0MzMyNTZ8MA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "mushroom risotto parmesan bowl"
+    },
+    {
+      "id": "d18",
+      "name": "Tiramisu",
+      "category": "dessert",
+      "price": 10,
+      "calories": 450,
+      "protein": 8,
+      "allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ],
+      "tags": [
+        "vegetarian",
+        "sweet",
+        "classic"
+      ],
+      "description": "Savoiardi soaked in espresso under whipped mascarpone, dusted with cocoa.",
+      "image": "https://images.unsplash.com/photo-1631206753348-db44968fd440?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8M3x8dGlyYW1pc3UlMjBzbGljZSUyMGNvY29hJTIwbWFzY2FycG9uZXxlbnwwfDB8fHwxNzg3NDMzMjU3fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "tiramisu slice cocoa mascarpone"
+    },
+    {
+      "id": "d19",
+      "name": "Dark Chocolate Fondant",
+      "category": "dessert",
+      "price": 11,
+      "calories": 520,
+      "protein": 7,
+      "allergens": [
+        "dairy",
+        "egg",
+        "gluten",
+        "nuts"
+      ],
+      "tags": [
+        "vegetarian",
+        "sweet",
+        "warm"
+      ],
+      "description": "Seventy percent chocolate cake with a molten centre, hazelnut praline and vanilla ice cream.",
+      "image": "https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwZm9uZGFudHxlbnwwfDB8fHwxNzg3NDMzNDMwfDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "chocolate lava cake molten center"
+    },
+    {
+      "id": "d20",
+      "name": "Berry Chia Bowl",
+      "category": "dessert",
+      "price": 9,
+      "calories": 210,
+      "protein": 11,
+      "allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "vegetarian",
+        "light",
+        "fresh",
+        "high-protein",
+        "fast"
+      ],
+      "description": "Chia soaked overnight in coconut milk, layered with Greek yoghurt and mixed berries.",
+      "image": "https://images.unsplash.com/photo-1530259152377-3a014e1092e0?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8Y2hpYSUyMHB1ZGRpbmclMjBiZXJyaWVzJTIweW9ndXJ0JTIwYm93bHxlbnwwfDB8fHwxNzg3NDMzMjU5fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "chia pudding berries yogurt bowl"
+    },
+    {
+      "id": "d21",
+      "name": "Fresh Mint Lemonade",
+      "category": "drink",
+      "price": 5,
+      "calories": 110,
+      "protein": 0,
+      "allergens": [],
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "halal",
+        "light",
+        "fresh",
+        "fast"
+      ],
+      "description": "Fresh lemon juice muddled with mint and a touch of sugar, served over ice.",
+      "image": "https://images.unsplash.com/photo-1685156328670-bad82b790a56?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8M3x8bWludCUyMGxlbW9uYWRlJTIwZ2xhc3MlMjBpY2V8ZW58MHwwfHx8MTc4NzQzMzU4N3ww&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "mint lemonade glass ice"
+    },
+    {
+      "id": "d22",
+      "name": "Iced Matcha Latte",
+      "category": "drink",
+      "price": 6,
+      "calories": 170,
+      "protein": 6,
+      "allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "vegetarian",
+        "halal",
+        "fast"
+      ],
+      "description": "Ceremonial-grade matcha whisked with cold milk over ice.",
+      "image": "https://images.unsplash.com/photo-1748466990753-dc200e7e0ace?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8Mnx8aWNlZCUyMG1hdGNoYSUyMGxhdHRlJTIwZ2xhc3N8ZW58MHwwfHx8MTc4NzQzMzU4OHww&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "iced matcha latte glass"
+    },
+    {
+      "id": "d23",
+      "name": "Sparkling Pomegranate Soda",
+      "category": "drink",
+      "price": 5,
+      "calories": 90,
+      "protein": 0,
+      "allergens": [],
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "halal",
+        "light",
+        "fresh",
+        "fast"
+      ],
+      "description": "Pomegranate juice topped with soda water and a wedge of lime.",
+      "image": null,
+      "imageQuery": "pomegranate soda glass lime"
+    },
+    {
+      "id": "d24",
+      "name": "Hummus & Warm Pita",
+      "category": "starter",
+      "price": 8,
+      "calories": 280,
+      "protein": 9,
+      "allergens": [
+        "gluten",
+        "sesame"
+      ],
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "halal",
+        "fast"
+      ],
+      "description": "Smooth chickpea hummus finished with olive oil and paprika, warm pita for dipping.",
+      "image": "https://images.unsplash.com/photo-1591299177061-2151e53fcaea?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8aHVtbXVzJTIwcGl0YSUyMG9saXZlJTIwb2lsJTIwcGFwcmlrYXxlbnwwfDB8fHwxNzg3NDMzNTkwfDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "hummus pita olive oil paprika"
+    },
+    {
+      "id": "d25",
+      "name": "Halloumi & Grain Salad",
+      "category": "salad",
+      "price": 15,
+      "calories": 460,
+      "protein": 22,
+      "allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "tags": [
+        "vegetarian",
+        "halal",
+        "grilled",
+        "high-protein"
+      ],
+      "description": "Grilled halloumi over farro with roasted peppers, rocket and a lemon dressing.",
+      "image": "https://images.unsplash.com/photo-1676976198095-61a3bbb061a1?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMGhhbGxvdW1pJTIwZ3JhaW4lMjBzYWxhZCUyMHBlcHBlcnN8ZW58MHwwfHx8MTc4NzQzMzU5MXww&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "grilled halloumi grain salad peppers"
+    },
+    {
+      "id": "d26",
+      "name": "Lamb Kofta Skewers",
+      "category": "main",
+      "price": 24,
+      "calories": 610,
+      "protein": 40,
+      "allergens": [],
+      "tags": [
+        "halal",
+        "grilled",
+        "high-protein",
+        "spicy"
+      ],
+      "description": "Spiced ground lamb skewers grilled over charcoal, served with grilled flatbread and toum.",
+      "image": "https://images.unsplash.com/photo-1779418682869-5a08f74ccaae?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8bGFtYiUyMGtvZnRhJTIwc2tld2VycyUyMGdyaWxsZWQlMjBjaGFyY29hbHxlbnwwfDB8fHwxNzg3NDMzNTkxfDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "lamb kofta skewers grilled charcoal"
+    },
+    {
+      "id": "d27",
+      "name": "Vegan Buddha Bowl",
+      "category": "main",
+      "price": 16,
+      "calories": 450,
+      "protein": 18,
+      "allergens": [
+        "sesame"
+      ],
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "halal",
+        "fresh",
+        "high-protein"
+      ],
+      "description": "Roasted sweet potato, crispy tofu, edamame and brown rice with a tahini-ginger dressing.",
+      "image": "https://images.unsplash.com/photo-1619957666910-bf7ba37cda1b?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8Mnx8dG9mdSUyMHJpY2UlMjBib3dsJTIwdmVnYW4lMjBzd2VldCUyMHBvdGF0b3xlbnwwfDB8fHwxNzg3NDMzNjA3fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "buddha bowl tofu sweet potato rice"
+    },
+    {
+      "id": "d28",
+      "name": "Grilled Salmon Teriyaki",
+      "category": "main",
+      "price": 26,
+      "calories": 540,
+      "protein": 39,
+      "allergens": [
+        "fish",
+        "soy",
+        "sesame"
+      ],
+      "tags": [
+        "grilled",
+        "high-protein",
+        "seafood"
+      ],
+      "description": "Grilled salmon glazed with a soy-mirin teriyaki sauce, sesame seeds, steamed rice.",
+      "image": "https://images.unsplash.com/photo-1675209705883-7aec595f5aa8?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8Z3JpbGxlZCUyMHNhbG1vbiUyMHRlcml5YWtpJTIwZ2xhemUlMjByaWNlfGVufDB8MHx8fDE3ODc0MzM1OTN8MA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "grilled salmon teriyaki glaze rice"
+    },
+    {
+      "id": "d29",
+      "name": "Fresh Fruit Platter",
+      "category": "dessert",
+      "price": 8,
+      "calories": 140,
+      "protein": 2,
+      "allergens": [],
+      "tags": [
+        "vegan",
+        "vegetarian",
+        "halal",
+        "light",
+        "fresh",
+        "fast"
+      ],
+      "description": "A seasonal selection of sliced fruit, chilled and simply presented.",
+      "image": "https://images.unsplash.com/photo-1523033904333-243d0283acae?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8Mnx8ZnJlc2glMjBmcnVpdCUyMHBsYXR0ZXIlMjBzbGljZWQlMjBzZWFzb25hbHxlbnwwfDB8fHwxNzg3NDMzNTk0fDA&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "fresh fruit platter sliced seasonal"
+    },
+    {
+      "id": "d30",
+      "name": "Greek Salad",
+      "category": "salad",
+      "price": 12,
+      "calories": 340,
+      "protein": 9,
+      "allergens": [
+        "dairy"
+      ],
+      "tags": [
+        "vegetarian",
+        "halal",
+        "fresh",
+        "classic"
+      ],
+      "description": "Tomato, cucumber, red onion, kalamata olives and feta, dressed with olive oil and oregano.",
+      "image": "https://images.unsplash.com/photo-1606735584785-1848fdcaea57?ixid=M3wxMDM5Njk0fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjBzYWxhZCUyMGZldGElMjBvbGl2ZXMlMjB0b21hdG98ZW58MHwwfHx8MTc4NzQzMzU5NXww&ixlib=rb-4.1.0&w=800&h=600&fit=crop&q=80",
+      "imageQuery": "greek salad feta olives tomato"
+    }
+  ]
+}

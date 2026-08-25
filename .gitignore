@@ -1,0 +1,31 @@
+node_modules/
+dist/
+build/
+
+# Secrets — .env.example is the committed template
+.env
+.env.*
+!.env.example
+
+# LibSQL: profiles + agent memory. Local state, and it holds user data.
+# The -shm/-wal siblings are SQLite's WAL files and are not matched by *.db.
+*.db
+*.db-shm
+*.db-wal
+
+# Expo / Metro
+.expo/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+*.tsbuildinfo

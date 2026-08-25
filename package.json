@@ -1,0 +1,18 @@
+{
+  "name": "palate",
+  "private": true,
+  "version": "0.0.1",
+  "workspaces": ["Mastra-agent", "React-native-front-end", "packages/*"],
+  "overrides": {
+    "@ag-ui/client": "0.0.58",
+    "@ag-ui/core": "0.0.58",
+    "@ag-ui/encoder": "0.0.58",
+    "@ag-ui/proto": "0.0.58",
+    "@copilotkit/runtime": {
+      "@ag-ui/client": "0.0.58",
+      "@ag-ui/core": "0.0.58",
+      "@ag-ui/encoder": "0.0.58",
+      "@ag-ui/proto": "0.0.58"
+    }
+  }
+}

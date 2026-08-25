@@ -1,0 +1,30 @@
+{
+  "name": "@palate/agent",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx --env-file=.env src/dev.ts",
+    "start": "tsx --env-file=.env src/server.ts",
+    "test": "tsx scripts/test.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ag-ui/client": "0.0.58",
+    "@ag-ui/core": "0.0.58",
+    "@ag-ui/mastra": "^1.1.2",
+    "@ai-sdk/openai": "^4.0.46",
+    "@copilotkit/runtime": "^1.69.0",
+    "@libsql/client": "^0.17.4",
+    "@mastra/core": "^1.61.0",
+    "@mastra/libsql": "^1.21.1",
+    "@mastra/memory": "^1.27.0",
+    "@palate/shared": "*",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4"
+  }
+}
